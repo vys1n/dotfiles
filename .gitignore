@@ -1,0 +1,25 @@
+cd ~/Code/dotfiles
+
+cat > .gitignore <<'EOF'
+# Editor temporary files
+*.swp
+*.swo
+*.tmp
+*~
+
+# Logs and caches
+*.log
+.cache/
+
+# Plugins
+plugins/
+
+# Secrets
+.env
+.env.*
+*.pem
+*.key
+
+# OS files
+.DS_Store
+EOF
